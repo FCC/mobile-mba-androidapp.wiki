@@ -14,7 +14,7 @@ body {
 table {
 	min-width: 300px;
 	margin-bottom: 20px;
-	max-width: 100%;
+	max-width: 90%;
 	background-color: transparent;
 	border-collapse: collapse;
 	border-spacing: 0px;
