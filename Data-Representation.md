@@ -2,7 +2,7 @@
 <head>
 <style type="text/css">
 .container {
-	width: 100%;
+	width: 50%;
 }
 
 body {
@@ -14,6 +14,7 @@ body {
 table {
 	min-width: 300px;
 	margin-bottom: 20px;
+        width: 100%;
 	max-width: 90%;
 	background-color: transparent;
 	border-collapse: collapse;
@@ -57,6 +58,41 @@ pre {
 <div class="container">
 	<body>
 		<h3>Mobile Performance Data Dictionary</h3>
+		<a href="#Measurement">Measurement</a>
+		<ul>
+			<li><strong>Tests</strong>
+				<div id="superdiv1" style="display: block;">
+					<ul class="contentList">
+						<li><a href="#JHTTPGETMT">JHTTPGETMT</a></li>
+						<li><a href="#JHTTPPOSTMT">JHTTPPOSTMT</a></li>
+						<li><a href="#JUDPLATENCY">JUDPLATENCY</a></li>
+					</ul>
+				</div></li>
+
+			<li><strong>Metrics</strong>
+
+				<div id="superdiv2" style="display: block;">
+					<ul class="contentList">
+						<li><a href="#phone_identity">phone_identity</a></li>
+						<li><a href="#network_data">network_data</a></li>
+						<li><a href="#gsm_cell_location">gsm_cell_location</a></li>
+						<li><a href="#cell_neighbour_tower_data">cell_neighbour_tower_data</a></li>
+						<li><a href="#last_known_location">last_known_location</a></li>
+						<li><a href="#location">location</a></li>
+					</ul>
+				</div></li>
+
+			<li><strong>Conditions</strong>
+
+				<div id="superdiv3" style="display: block;">
+					<ul class="contentList">
+						<li><a href="#PARAM_EXPIRED">PARAM_EXPIRED</a></li>
+						<li><a href="#NETACTIVITY">NETACTIVITY</a></li>
+						<li><a href="#CPUACTIVITY">CPUACTIVITY</a></li>
+					</ul>
+				</div></li>
+		</ul>
+		<a href="#Example">Jump to example result.</a>
 		<p>The FCC Measuring Broadband America (MBA) Program's Mobile
 			Measurement Effort developed in cooperation with SamKnows Ltd. and
 			diverse stakeholders employs a client-server based anonymized data
