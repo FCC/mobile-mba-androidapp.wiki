@@ -76,6 +76,7 @@ pre {
 						<li><a href="#phone_identity">phone_identity</a></li>
 						<li><a href="#network_data">network_data</a></li>
 						<li><a href="#gsm_cell_location">gsm_cell_location</a></li>
+						<li><a href="#cdma_cell_location">cdma_cell_location</a></li>
 						<li><a href="#cell_neighbour_tower_data">cell_neighbour_tower_data</a></li>
 						<li><a href="#last_known_location">last_known_location</a></li>
 						<li><a href="#location">location</a></li>
@@ -215,8 +216,9 @@ pre {
 					<td class="code">metrics</td>
 					<td class="shorter">JSON Array</td>
 					<td class="shorter">Results for <a href="#phone_identity">phone_identity</a>,
-						<a href="#network_data">network_data</a>, <a
-						href="#gsm_cell_location">gsm_cell_location</a>, <a
+						<a href="#network_data">network_data</a>, [<a
+						href="#gsm_cell_location">gsm_cell_location</a> OR <a
+						href="#cdma_cell_location">cdma_cell_location</a>], <a
 						href="#cell_neighbour_tower_data">cell_neighbour_tower_data</a>, <a
 						href="#last_known_location">last_known_location</a>, <a
 						href="#location">location</a></td>
@@ -850,6 +852,42 @@ pre {
 					<td class="longer">The field holds an integer from the Android
 						method that identifies the primary scrambling code of the serving
 						cell on a UMTS network.</td>
+				</tr>
+			</tbody>
+		</table>
+		
+				<h3 id="cdma_cell_location">cdma_cell_location Reference</h3>
+		<table>
+			<thead>
+				<tr>
+					<th>Property</th>
+					<th>Type</th>
+					<th>Description</th>
+					<th>Explanation</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td class="code">type</td>
+					<td class="shorter">String</td>
+					<td class="shorter">cdma_cell_location</td>
+					<td class="longer">The passive metric type 'cdma_cell_location'
+						describes the location of handset determined by the CDMA provider
+						technology.</td>
+				</tr>
+				<tr>
+					<td class="code">datetime</td>
+					<td class="shorter">String</td>
+					<td class="shorter">Fri Jan 25 15:35:07 GMT 2013</td>
+					<td class="longer">The unix time and date of the handset
+						performing the measurement at the beginning of the observations.</td>
+				</tr>
+				<tr>
+					<td class="code">timestamp</td>
+					<td class="shorter">Integer</td>
+					<td class="shorter">1359128107</td>
+					<td class="longer">The unix timestamp of the handset
+						performing the measurement at the beginning of the observations.</td>
 				</tr>
 				<tr>
 					<td class="code">base_station_id</td>
