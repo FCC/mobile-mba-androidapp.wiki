@@ -78,7 +78,6 @@ pre {
 						<li><a href="#gsm_cell_location">gsm_cell_location</a></li>
 						<li><a href="#cdma_cell_location">cdma_cell_location</a></li>
 						<li><a href="#cell_neighbour_tower_data">cell_neighbour_tower_data</a></li>
-						<li><a href="#last_known_location">last_known_location</a></li>
 						<li><a href="#location">location</a></li>
 					</ul>
 				</div></li>
@@ -220,7 +219,6 @@ pre {
 						href="#gsm_cell_location">gsm_cell_location</a> OR <a
 						href="#cdma_cell_location">cdma_cell_location</a>], <a
 						href="#cell_neighbour_tower_data">cell_neighbour_tower_data</a>, <a
-						href="#last_known_location">last_known_location</a>, <a
 						href="#location">location</a></td>
 					<td class="longer">(See below for details of array.) <br></br>
 						There are 6 entries in this array, one for each result type.
@@ -1072,78 +1070,6 @@ pre {
 			</tbody>
 		</table>
 
-		<h3 id="last_known_location">last_known_location Reference</h3>
-		<table>
-			<thead>
-				<tr>
-					<th>Property</th>
-					<th>Type</th>
-					<th>Description</th>
-					<th>Explanation</th>
-				</tr>
-			</thead>
-			<tbody>
-				<tr>
-					<td class="code">type</td>
-					<td class="shorter">String</td>
-					<td class="shorter">last_known_location</td>
-					<td class="longer">The passive metric type
-						'last_known_location' describes the last location of the handset
-						determined by network provider technology or GPS. This value is
-						cached and displayed to the user but is not provided in the data
-						transferred from the handset to the network.</td>
-				</tr>
-				<tr>
-					<td class="code">accuracy</td>
-					<td class="shorter">Float</td>
-					<td class="shorter">android.location.Location<br>.getAccuracy()
-					</td>
-					<td class="longer">The field holds a float from the Android
-						method that identifies the accuracy of this location, in meters.</td>
-				</tr>
-				<tr>
-					<td class="code">datetime</td>
-					<td class="shorter">String</td>
-					<td class="shorter">Thu Jan 24 22:40:05 EST 2013</td>
-					<td class="longer">The unix time and date of the handset
-						performing the measurement at the beginning of the observations.</td>
-				</tr>
-				<tr>
-					<td class="code">latitude</td>
-					<td class="shorter">Double</td>
-					<td class="shorter">android.location.Location<br>.getLatitude()
-					</td>
-					<td class="longer">The field holds a double from the Android
-						method that identifies the latitude, in degrees.</td>
-				</tr>
-				<tr>
-					<td class="code">location_type</td>
-					<td class="shorter">String</td>
-					<td class="shorter">[network|gps]</td>
-					<td class="longer">The field holds a string that identifies
-						whether location was derived from the cellular network technology
-						or the handset's GPS.</td>
-				</tr>
-				<tr>
-					<td class="code">longitude</td>
-					<td class="shorter">Double</td>
-					<td class="shorter">android.location.Location<br>.getLongitude()
-					</td>
-					<td class="longer">The field holds a double from the Android
-						method that identifies the longitude, in degrees.</td>
-				</tr>
-				<tr>
-					<td class="code">timestamp</td>
-					<td class="shorter">Integer</td>
-					<td class="shorter">android.location.Location<br>.getTime()
-					</td>
-					<td class="longer">The unix timestamp of the handset
-						performing the measurement at the beginning of the observations.</td>
-				</tr>
-			</tbody>
-		</table>
-
-
 		<h3 id="location">location Reference</h3>
 		<table>
 			<thead>
@@ -1550,30 +1476,12 @@ pre {
             "cell_tower_id": "-1"
         },
         {
-            "timestamp": "1359085118",
-            "longitude": "-77.1999999",
-            "latitude": "38.7999999",
-            "location_type": "network",
-            "datetime": "Thu Jan 24 22:38:38 EST 2013",
-            "type": "last_known_location",
-            "accuracy": "867.0"
-        },
-        {
             "timestamp": "1359085205",
             "longitude": "-77.19999999",
             "latitude": "38.79999999",
             "location_type": "network",
             "datetime": "Thu Jan 24 22:40:05 EST 2013",
             "type": "location",
-            "accuracy": "867.0"
-        },
-        {
-            "timestamp": "1359085205",
-            "longitude": "-77.19999999",
-            "latitude": "38.79999999",
-            "location_type": "network",
-            "datetime": "Thu Jan 24 22:40:05 EST 2013",
-            "type": "last_known_location",
             "accuracy": "867.0"
         }
     ],
