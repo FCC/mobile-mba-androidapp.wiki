@@ -131,6 +131,15 @@ pre {
 					<td class="longer">The timestamp recoded at server side at the
 						moment the result file is being received.</td>
 				</tr>
+                                 <tr>
+					<td class="code">sim_operator_code</td>
+					<td class="shorter">String</td>
+					<td class="shorter">android.telephony.TelephonyManager<br>.getSimOperator()
+					</td>
+					<td class="longer">The field holds string from the Android
+						method that identifies the MCC+MNC (mobile country code + mobile
+						network code) of the provider of the SIM.</td>
+				</tr>
 				<tr>
 					<td class="code">_sourceip</td>
 					<td class="shorter">String</td>
@@ -745,15 +754,6 @@ pre {
 						from the Android method that identifies whether the active
 						connection is considered roaming on the current network, for GSM
 						purposes.</td>
-				</tr>
-				<tr>
-					<td class="code">sim_operator_code</td>
-					<td class="shorter">String</td>
-					<td class="shorter">android.telephony.TelephonyManager<br>.getSimOperator()
-					</td>
-					<td class="longer">The field holds string from the Android
-						method that identifies the MCC+MNC (mobile country code + mobile
-						network code) of the provider of the SIM.</td>
 				</tr>
 				<tr>
 					<td class="code">sim_operator_name</td>
