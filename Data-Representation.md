@@ -119,7 +119,7 @@ pre {
 				<tr>
 					<th>Property</th>
 					<th>Type</th>
-					<th>Description/Data Example</th>
+					<th>Description</th>
 					<th>Explanation</th>
 				</tr>
 			</thead>
