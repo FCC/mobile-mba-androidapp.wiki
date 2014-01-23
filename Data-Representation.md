@@ -140,6 +140,13 @@ pre {
 						seen by the collecting infrastructure.</td>
 				</tr>
                                  <tr>
+					<td class="code">enterprise_id</td>
+					<td class="shorter">String</td>
+					<td class="shorter">FCC_Public</td>
+					<td class="longer">The code for different panel programs.
+                                 </td>
+				</tr>
+                                 <tr>
 					<td class="code">sim_operator_code</td>
 					<td class="shorter">String</td>
 					<td class="shorter">android.telephony.TelephonyManager<br>.getSimOperator()
