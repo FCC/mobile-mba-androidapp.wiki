@@ -132,6 +132,14 @@ pre {
 						moment the result file is being received.</td>
 				</tr>
                                  <tr>
+					<td class="code">_sourceip</td>
+					<td class="shorter">String</td>
+					<td class="shorter">source ip address</td>
+					<td class="longer">The Internet Protocol (IP) address of the
+						handset submitting the results to the collecting infrastructure as
+						seen by the collecting infrastructure.</td>
+				</tr>
+                                 <tr>
 					<td class="code">sim_operator_code</td>
 					<td class="shorter">String</td>
 					<td class="shorter">android.telephony.TelephonyManager<br>.getSimOperator()
@@ -140,14 +148,7 @@ pre {
 						method that identifies the MCC+MNC (mobile country code + mobile
 						network code) of the provider of the SIM.</td>
 				</tr>
-				<tr>
-					<td class="code">_sourceip</td>
-					<td class="shorter">String</td>
-					<td class="shorter">source ip address</td>
-					<td class="longer">The Internet Protocol (IP) address of the
-						handset submitting the results to the collecting infrastructure as
-						seen by the collecting infrastructure.</td>
-				</tr>
+
 				<tr>
 					<td class="code">submission_type</td>
 					<td class="shorter">String</td>
