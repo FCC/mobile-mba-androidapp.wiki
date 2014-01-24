@@ -223,7 +223,7 @@ pre {
 					<td class="code">tests</td>
 					<td class="shorter">JSON Array</td>
 					<td class="shorter">Results for <a href="#JHTTPGETMT">JHTTPGETMT</a>,
-						<a href="#JHTTPPOSTMT">JHTTPPOSTMT</a>, <a href="#JUDPLATENCY">JUDPLATENCY</a>
+						<a href="#JHTTPPOSTMT">JHTTPPOSTMT</a>, <a href="#JUDPLATENCY">JUDPLATENCY</a>,<a href="#CLOSESTTARGET">CLOSESTTARGET</a>
 					</td>
 					<td class="longer">(See below for details of array.) <br></br>
 						There are 3 entries in this array, one for each result type.
