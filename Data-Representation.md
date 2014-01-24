@@ -587,7 +587,7 @@ pre {
 					<td class="code">type</td>
 					<td class="shorter">String</td>
 					<td class="shorter">CLOSESTTARGET</td>
-					<td class="longer"></td>
+					<td class="longer">The active metric type 'CLOSESTTARGET'contains the nearest (in latency) measurement server that the client assess as it activates for testing</td>
 				</tr>
 				<tr>
 					<td class="code">timestamp</td>
@@ -609,14 +609,8 @@ pre {
 					<td class="shorter">Boolean</td>
 					<td class="shorter">true</td>
 					<td class="longer">The field represents the success or failure
-						of the measurement. True denotes a successful execution of the
-						entire test.</td>
-				</tr>
-				<tr>
-					<td class="code">closest_target</td>
-					<td class="shorter">string</td>
-					<td class="shorter">samknows1.chi2.level3.net</td>
-					<td class="longer">The field contains the nearest (in latency) measurement server 					that the client assess as it activates for testing</td>
+					of the measurement. True denotes a successful execution of the
+					entire test.</td>
 				</tr>
 				<tr>
 					<td class="code">ip_closest_target</td>
