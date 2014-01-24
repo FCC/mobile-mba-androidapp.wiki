@@ -572,7 +572,60 @@ pre {
 				</tr>
 			</tbody>
 		</table>
-
+<h3 id="CLOSESTTARGET">CLOSESTTARGET Reference</h3>
+		<table>
+			<thead>
+				<tr>
+					<th>Property</th>
+					<th>Type</th>
+					<th>Description</th>
+					<th>Explanation</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td class="code">type</td>
+					<td class="shorter">String</td>
+					<td class="shorter">CLOSESTTARGET</td>
+					<td class="longer"></td>
+				</tr>
+				<tr>
+					<td class="code">timestamp</td>
+					<td class="shorter">Integer</td>
+					<td class="shorter">1384442005</td>
+					<td class="longer">The field contains the time the measurement
+						concluded represented as a sql TIMESTAMP datatype.
+						http://developer.android.com/reference/java/sql/Timestamp.html</td>
+				</tr>
+				<tr>
+					<td class="code">datetime</td>
+					<td class="shorter">String</td>
+					<td class="shorter">Thu Nov 14 09:13:25 CST 2013</td>
+					<td class="longer">The field contains the time test finished
+						in UTC.</td>
+				</tr>
+				<tr>
+					<td class="code">success</td>
+					<td class="shorter">Boolean</td>
+					<td class="shorter">true</td>
+					<td class="longer">The field represents the success or failure
+						of the measurement. True denotes a successful execution of the
+						entire test.</td>
+				</tr>
+				<tr>
+					<td class="code">closest_target</td>
+					<td class="shorter">string</td>
+					<td class="shorter">samknows1.chi2.level3.net</td>
+					<td class="longer">The field contains the nearest (in latency) measurement server 					that the client assess as it activates for testing</td>
+				</tr>
+				<tr>
+					<td class="code">ip_closest_target</td>
+					<td class="shorter">String</td>
+					<td class="shorter">4.30.14.254</td>
+					<td class="longer">The field contains the IP address of the nearest measurement 					server</td>
+				</tr>
+			</tbody>
+		</table>
 		<h3 id="phone_identity">phone_identity Reference</h3>
 		<table>
 			<thead>
