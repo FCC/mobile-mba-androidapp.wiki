@@ -587,7 +587,7 @@ pre {
 					<td class="code">type</td>
 					<td class="shorter">String</td>
 					<td class="shorter">CLOSESTTARGET</td>
-					<td class="longer">The active metric type 'CLOSESTTARGET'contains the nearest (in latency) measurement server that the client assess as it activates for testing</td>
+					<td class="longer">The active metric type 'CLOSESTTARGET' contains the nearest (in latency) measurement server that the client assess as it activates for testing</td>
 				</tr>
 				<tr>
 					<td class="code">timestamp</td>
