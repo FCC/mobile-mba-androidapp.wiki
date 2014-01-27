@@ -494,7 +494,7 @@ pre {
 					<td class="code">type</td>
 					<td class="shorter">String</td>
 					<td class="shorter">JUDPLATENCY</td>
-					<td class="longer"></td>
+					<td class="longer">The active metric type 'JUDPLATENCY' describes measurement results of the active test for latency performance.</td>
 				</tr>
 				<tr>
 					<td class="code">datetime</td>
@@ -699,7 +699,7 @@ pre {
 					<td class="code">type</td>
 					<td class="shorter">String</td>
 					<td class="shorter">network_data</td>
-					<td class="longer"></td>
+					<td class="longer">The passive metric type 'network_data' describes features of the wireless connectivity of the active network connection.</td>
 				</tr>
 				<tr>
 					<td class="code">active_network_type</td>
