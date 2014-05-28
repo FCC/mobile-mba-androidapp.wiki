@@ -85,7 +85,7 @@ If at any time you want to stop participating in this program, simply delete the
 
 * GPL2 GNU Licensing Agreement http://www.gnu.org/licenses/gpl-2.0.html
 
-* About the FCC and Paperwork Reduction Act of 1995 Notice.  This Collection Authorized By OMB Control No. 3060-1139 (Expires 2/28/2014). http://www.fcc.gov/measuring-broadband-america/mobile/pra-privacy-act-notice.html
+* About the FCC and Paperwork Reduction Act of 1995 Notice.  This Collection Authorized By OMB Control No. 3060-1139 (Expires 05/31/2017). http://www.fcc.gov/measuring-broadband-america/mobile/pra-privacy-act-notice.html
 
 * Mobile Provider Disclaimers http://www.fcc.gov/measuring-broadband-america/mobile/mobile-provider-disclaimers.html
 
